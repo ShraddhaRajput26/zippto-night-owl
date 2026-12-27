@@ -5,7 +5,7 @@
 - Report: [docs/report.pdf](docs/report.pdf)
 - CFO memo: [docs/cfo_memo.pdf](docs/cfo_memo.pdf)
 - Answer table with queries: [outputs/answers.md](outputs/answers.md)
-- Live dashboard: ADD-STREAMLIT-LINK
+- Live dashboard: [ADD-STREAMLIT-LINK](https://zippto-night-owl-a2qgjn8myyhabz6acndnpi.streamlit.app/)
 
 ## Layout
 | Path | Content |
