@@ -1,0 +1,15 @@
+{
+ "raw": 340249,
+ "after_dedup": 336547,
+ "after_test": 335647,
+ "refund_rows": 10005,
+ "cancelled": 8661,
+ "delivered": 316981,
+ "utc": 102224,
+ "test_rows": 900,
+ "city_rows": 102359,
+ "night_clock_flips": 17710,
+ "idle_store_nights": 0,
+ "store_nights": 896,
+ "prelaunch_night": 0
+}
